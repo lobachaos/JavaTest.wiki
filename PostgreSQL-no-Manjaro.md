@@ -40,3 +40,4 @@ grant all privileges on database "NOME" to nome_do_usuario;
 ~~~
 
 ## Enjoy ;3 !
+Agora só utilizar a interface gráfica que lhe agrada (;
