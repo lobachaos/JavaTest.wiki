@@ -38,6 +38,11 @@ create database NOME;
 create user nome_do_usuario with password 'senha';
 grant all privileges on database "NOME" to nome_do_usuario;
 ~~~
+## Adicionando  **SuperUser** :
+
+~~~~
+ALTER USER nome_do_usuario WITH SUPERUSER;
+~~~~
 
 ## Enjoy ;3 !
 Agora só utilizar a interface gráfica que lhe agrada (;
